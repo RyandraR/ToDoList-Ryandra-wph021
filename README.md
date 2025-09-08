@@ -1,11 +1,12 @@
-# 📝 Willy TodoList
+# 📝 Ryandra-wph021 TodoList
 
 A simple and modern **TodoList App** built with **Next.js, TypeScript, Tailwind CSS, and ShadCN UI**.  
 Deployed seamlessly on **Vercel** 🚀.
 
 ## 🌐 Live Demo
 
-👉 [ryandra-todolist.vercel.app]()
+👉 [https://to-do-list-ryandra-wph021.vercel.app/]
+Link Backend: 'https://betodolist-main-production.up.railway.app'
 
 ## ✨ Features
 
@@ -30,7 +31,7 @@ Deployed seamlessly on **Vercel** 🚀.
 git clone
 
 # Navigate to the project folder
-cd
+cd todolist
 
 # Install dependencies
 npm install
@@ -38,5 +39,9 @@ npm install
 # Start the development server
 npm run dev
 ```
+
 # ToDoList-Ryandra-wph021
+
 # ToDoList-Ryandra-wph021
+
+Link Backend: 'https://betodolist-main-production.up.railway.app'
